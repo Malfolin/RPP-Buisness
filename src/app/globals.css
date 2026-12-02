@@ -1,0 +1,51 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "PT Serif", Georgia, serif;
+  --font-sans: "IBM Plex Sans", system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, monospace;
+
+  --color-paper: #f5f2ea;
+  --color-sheet: #fffdf8;
+  --color-ink: #1c1f1d;
+  --color-muted: #5d625e;
+  --color-line: #d9d3c4;
+  --color-line-strong: #b9b09c;
+  --color-accent: #1f4e5f;
+  --color-accent-soft: #e3ecee;
+
+  --color-ok: #2e7048;
+  --color-ok-soft: #e4f0e7;
+  --color-warn: #a66a12;
+  --color-warn-soft: #f7ecd6;
+  --color-bad: #a83a2c;
+  --color-bad-soft: #f6e1dd;
+}
+
+html {
+  background: var(--color-paper);
+  color: var(--color-ink);
+}
+
+body {
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+.num {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+input[type="number"]::-webkit-outer-spin-button,
+input[type="number"]::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+@media print {
+  html, body { background: #fff; }
+  .no-print { display: none !important; }
+  .print-sheet { border: none !important; box-shadow: none !important; }
+  @page { margin: 14mm; }
+}
